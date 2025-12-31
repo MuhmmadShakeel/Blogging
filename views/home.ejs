@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include("head") %>
+  <title>Home</title>
+</head>
+<body>
+
+  <%- include("nav") %>
+
+  <div class="container mt-4">
+    <div class="row">
+
+        <% blog.forEach(blogs => { %>
+
+          <div class="col-md-4 mb-3">
+            <div class="card h-100">
+
+              <img 
+                src="<%= blogs.coverImageUrl %>" 
+                class="card-img-top" 
+                alt="Blog image"
+              >
+
+              <div class="card-body">
+                <h5 class="card-title"><%= blogs.title %></h5>
+                <p class="card-text">
+                  <%= blogs.body.substring(0, 100) %>...
+                </p>
+
+                <a href="/blog/<%= blog._id %>" class="btn btn-primary">
+                  Read More
+                </a>
+              </div>
+
+            </div>
+          </div>
+
+        <% }) %>
+
+    </div>
+  </div>
+
+  <%- include("script") %>
+
+</body>
+</html>

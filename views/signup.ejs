@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include("head") %>
+  <title>Signup</title>
+</head>
+<body>
+
+  <%- include("nav") %>
+
+  <div class="container mt-5">
+    <h2 class="mb-4">Create Account</h2>
+
+    <form action="/signup" method="post">
+      <div class="mb-3">
+        <label class="form-label" for="fullname">Name</label>
+        <input type="text"  name="fullname" class="form-control" id="fullname" placeholder="Enter your name">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label" for="email">Email</label>
+        <input type="email"  name="email" class="form-control" id="email" placeholder="Enter your email">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label" for="password">Password</label>
+        <input type="password"  name="password" class="form-control" id="password" placeholder="Create a password">
+      </div>
+
+      <button class="btn btn-primary w-100">Sign Up</button>
+    </form>
+  </div>
+
+  <%- include("script") %>
+
+</body>
+</html>
